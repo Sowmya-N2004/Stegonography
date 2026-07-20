@@ -1,0 +1,44 @@
+Description
+
+Steganography is a technique used to hide secret information inside a digital file without changing its visible appearance. This project implements Image Steganography using the Least Significant Bit (LSB) algorithm in C. It allows users to securely embed a text file into a BMP image and later extract the hidden message from the generated stego image.
+
+Techniques Used
+
+Least Significant Bit (LSB) Steganography
+BMP Image Processing
+File Handling
+Bit Manipulation
+Command Line Argument Processing
+Data Encoding & Decoding
+Magic String Verification
+Image Capacity Validation
+
+Technologies Used
+
+Programming Language: C
+Operating System: Linux (Ubuntu)
+Compiler: GCC
+Editor/IDE: Visual Studio Code / Vim
+Image Format: 54-bit BMP
+
+Tools Used
+
+GCC Compiler
+Linux Terminal
+Make/GCC Commands
+Visual Studio Code
+
+Input
+
+Encoding
+Source BMP Image (beautiful.bmp)
+Secret Text File (secret.txt)
+Output Stego Image Name (stego.bmp)
+Example:
+./a.out -e beautiful.bmp secret.txt stego.bmp
+
+Decoding
+Stego Image (stego.bmp)
+Output File Name
+Example:
+./a.out -d stego.bmp output
